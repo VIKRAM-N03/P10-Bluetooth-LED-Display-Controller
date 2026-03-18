@@ -1,0 +1,29 @@
+P10 LED Display to Arduino:
+
+DATA → Pin 11
+CLK  → Pin 13
+LAT  → Pin 10
+OE   → Pin 9
+
+A → Pin 6
+B → Pin 7
+C → Pin 8
+
+GND → GND
+VCC → External 5V
+
+----------------------------------
+
+HC-05 Bluetooth to Arduino:
+
+VCC → 5V
+GND → GND
+TX  → Pin 2
+RX  → Pin 3 (use voltage divider)
+
+----------------------------------
+
+IMPORTANT:
+- Use external 5V supply for P10
+- Do not power P10 from Arduino
+- Common ground required
